@@ -87,7 +87,7 @@ export const phases: Phase[] = [
       "Researchers believe people harvested and propagated shellfish, tended estuarine root gardens, gathered berries, and intentionally built up shell middens to create foundations for plank houses.",
     evidenceTitle: "Preserved knowledge and practice",
     evidence:
-      "Organic artifacts, shellfish remains, hearths, worked bone, and stone tools illuminate everyday life. A rare wooden atlatl—part of a spear-throwing tool—survived in the wet deposits.",
+      "Organic artifacts, shellfish remains, hearths, worked bone, and stone tools illuminate everyday life. A rare wooden atlatl, part of a spear-throwing tool, survived in the wet peat deposits.",
     findings: [
       "Wooden atlatl dated to 7,264-7,165 BP",
       "Hearths and shell midden layers dated to about 5,650-5,400 BP",
@@ -136,7 +136,7 @@ export const discoveries: Discovery[] = [
     age: "14,802-13,478 BP",
     title: "A place to make tools",
     description:
-      "Stone flakes and cores lay together above an anvil stone—evidence of people making and working with tools at the island’s oldest dated layers.",
+      "Stone flakes and cores lay together above an anvil stone. Evidence of people making and working with tools at the island's oldest dated layers.",
     icon: "stone",
   },
   {
@@ -160,7 +160,7 @@ export const discoveries: Discovery[] = [
     age: "5,800-5,400 BP",
     title: "Hearths and a Needle",
     description:
-      "Intact hearths held charcoal, burnt plant and animal remains, and worked bone—traces of meals, warmth, and daily activity. Nearby, layed a bone needle possibly used for sewing clothing or nets.",
+      "Intact hearths held charcoal, burnt plant and animal remains, and worked bone. Traces of meals, warmth, and daily activity. Nearby, layed a bone needle possibly used for sewing clothing or nets.",
     icon: "hearth",
   },
   {
