@@ -1282,6 +1282,37 @@ summary:focus-visible {
   font-style: italic;
 }
 
+.footer-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.github-link {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid rgb(210 224 205 / 25%);
+  border-radius: 50%;
+  color: var(--sun-light);
+  transition:
+    color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.github-link:hover {
+  border-color: var(--sun-light);
+  color: #f4f0e4;
+  transform: translateY(-2px);
+}
+
+.github-link svg {
+  width: 19px;
+  height: 19px;
+}
+
 .back-to-top {
   display: inline-flex;
   gap: 14px;
