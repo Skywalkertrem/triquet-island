@@ -73,7 +73,19 @@ The generated static site is written to `dist/`. Preview it locally with:
 pnpm preview
 ```
 
-Deploy the contents of `dist/` to any static web host. No backend, database, environment variables, or server-side rendering are required. The current configuration assumes deployment at the host’s root path.
+No backend, database, environment variables, or server-side rendering are required. The Vite `base` is set to `/triquet-island/` for the project’s GitHub Pages URL.
+
+## GitHub Pages deployment
+
+The workflow in `.github/workflows/deploy.yml` builds the site and deploys `dist/` to GitHub Pages after every push to the `github-pages` branch. It can also be started manually from the repository’s Actions tab.
+
+In the repository’s **Settings → Pages**, set **Source** to **GitHub Actions**. After the workflow succeeds, the site will be available at:
+
+```text
+https://skywalkertrem.github.io/triquet-island/
+```
+
+Do not configure Pages to publish the source branch directly: the source site requires the Vite build step to compile TypeScript, import CSS, and generate correctly prefixed asset URLs. For deployment at a custom domain or a different repository name, update `base` in `vite.config.ts`.
 
 ## Project structure
 
